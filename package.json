@@ -1,0 +1,26 @@
+{
+  "name": "campaign-scheduler",
+  "version": "1.0.0",
+  "description": "Node.js Campaign Scheduler with runtime updates (in-memory)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "scheduler",
+    "campaign",
+    "express"
+  ],
+  "author": "Mehboob Alam",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "body-parser": "^2.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

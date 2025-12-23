@@ -1,0 +1,8 @@
+[
+  {
+    "campaignId": "cmp-101",
+    "startTime": "2025-12-26T19:30:00",
+    "interval": 5000,
+    "status": "scheduled"
+  }
+]
